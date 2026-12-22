@@ -14,7 +14,9 @@
 - [日本大阪节点三档透明规格](#日本大阪节点三档透明规格)
 - [3 分钟快速开通流程](#3-分钟快速开通流程)
 - [全平台官方客户端下载](#全平台官方客户端下载)
+- [实测延迟参考](#实测延迟参考--latency-reference)
 - [文档导航](#文档导航)
+- [检索关键词](#检索关键词--keywords)
 - [新节点地区投票与意见反馈](#新节点地区投票与意见反馈)
 
 ---
@@ -73,10 +75,23 @@
 
 ---
 
+## 实测延迟参考 / Latency Reference
+
+| 测试路径 / Path | 平均延迟 / Avg latency | 丢包 / Loss | TCP 443 握手 |
+| :--- | :---: | :---: | :---: |
+| 新加坡 → 大阪 / Singapore → Osaka | 76.2 ms | 0% | 88 ms |
+
+> 以上为新加坡→大阪实测参考值，**非固定 SLA 承诺**，实际体验取决于你的本地网络与线路。/ Reference measurement only, not an SLA.
+
+---
+
 ## 文档导航
 
 - 📘 **[全平台客户端配置与排查指南 (`docs/client-setup.md`)](./docs/client-setup.md)** — Windows / macOS / Android / iOS 导入 Access Key 分步教程与常见故障处理
 - 💳 **[三链 USDT 自助下单与核账说明 (`docs/usdt-checkout.md`)](./docs/usdt-checkout.md)** — Arbitrum / Polygon / Tron (TRC-20) 转账精度、手续费与凭证保管指南
+- 📱 **[手机端配置 iOS / Android (docs/mobile-setup.md)](./docs/mobile-setup.md)** — 安装、导入 Access Key、分流与省电建议（中英双语）
+- 💻 **[桌面端配置 Windows / macOS / Linux (docs/desktop-setup.md)](./docs/desktop-setup.md)** — 客户端配置与常见问题（中英双语）
+- 🛠️ **[连接排障与自助查单 (docs/troubleshooting.md)](./docs/troubleshooting.md)** — 连接排查、三链 USDT 确认时间与 TxID 查单
 - ❓ **[常见问题解答 (`docs/faq.md`)](./docs/faq.md)** — 设备数限制、流量计算、更换设备与新节点投票说明
 
 ---
@@ -88,3 +103,11 @@
 - 支持一键投票地区：**东京、新加坡、香港、洛杉矶、法兰克福、伦敦**，也支持填写自定义地区。
 - 投票入口：[https://vpn.huangchengpo.com/](https://vpn.huangchengpo.com/) 或 [https://vpn.huangchengpo.com/landing/](https://vpn.huangchengpo.com/landing/)
 - 节点上线公告、测速更新与补货通知会第一时间发布在 Telegram 公开频道：[https://t.me/vpnhood_osaka](https://t.me/vpnhood_osaka)
+
+---
+
+## 检索关键词 / Keywords
+
+VpnHood 教程、VpnHood 客户端配置、VpnHood Access Key 导入、日本大阪 VPS 节点、大阪低延迟节点、USDT 购买 VPN、Arbitrum / Polygon / TRC-20 USDT 支付、iOS VpnHood 设置、Android VpnHood 分流、Windows / macOS / Linux VpnHood 客户端。
+
+VpnHood tutorial, VpnHood client setup, import VpnHood access key, Japan Osaka node, low-latency Osaka VPS, pay with USDT, Arbitrum / Polygon / TRC-20 checkout, VpnHood iOS / Android / Windows / macOS / Linux guide.
