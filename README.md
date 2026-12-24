@@ -17,6 +17,7 @@
 - [Pay with USDT on three chains](#pay-with-usdt-on-three-chains)
 - [Import your Access Key](#import-your-access-key)
   - [Android](#android) · [Windows](#windows) · [macOS](#macos) · [iOS / iPadOS](#ios--ipados)
+- [Need a Dedicated Private VPS?](#need-a-dedicated-private-vps)
 - [FAQ](#faq)
 - [Acceptable Use Policy](#acceptable-use-policy)
 - [Documentation index](#documentation-index)
@@ -121,6 +122,20 @@ More detail: [docs/client-setup.md](./docs/client-setup.md) · [docs/mobile-setu
 
 ---
 
+## Need a Dedicated Private VPS?
+
+**Want Your Own Private VPS? — 1-on-1 Self-Hosting Setup (\$19 USDT, One-Time)**
+
+If you would rather run a server that only you control, we offer a one-time 1-on-1 setup walkthrough for your own private VpnHood server:
+
+- **Your own server, your own control.** You rent your own VPS (Vultr / Hetzner / DigitalOcean, etc.) under your own account and keep 100% root control.
+- **1-on-1 text/script walkthrough.** We guide you through installing open-source VpnHood! SERVER, generating private keys for your own devices, and applying basic firewall hardening.
+- **One-time fee: \$19 USDT** (Arbitrum / Polygon / TRC-20).
+
+**Book a session:** DM [@HuanChengPo on X](https://x.com/HuanChengPo) or contact us via the Telegram channel [@vpnhood_osaka](https://t.me/vpnhood_osaka).
+
+---
+
 ## FAQ
 
 **Is an account required?**
@@ -213,6 +228,15 @@ The service is intended for privacy, safer public Wi-Fi while travelling, and lo
 - **付了款没出 Key？** 先核对网络和实际到账金额是否与订单完全一致，保留 TxID，仍未出码请通过 Telegram 频道 https://t.me/vpnhood_osaka 联系，附上 TxID（不要公开 Access Key）。
 - **导入失败？** 重新完整复制密钥，去掉空格和换行，并升级到最新官方客户端。
 - **连上但打不开网页？** 退出其他 VPN/代理和浏览器代理插件，切换 Wi-Fi 与移动网络测试，确认系统时间自动同步。
+
+### 需要独享自建 VPS？
+
+**想要一台只属于自己的私有 VPS？— 1 对 1 自建部署教学（\$19 USDT，一次性）**
+
+- **服务器归你所有、完全掌控：** 你用自己的账号租用 VPS（Vultr / Hetzner / DigitalOcean 等），保留 100% root 权限。
+- **1 对 1 文字/脚本指导：** 带你安装开源 VpnHood! SERVER、为你自己的设备生成私有密钥，并完成基础防火墙加固。
+- **一次性费用：\$19 USDT**（Arbitrum / Polygon / TRC-20）。
+- **预约方式：** 在 X 私信 [@HuanChengPo](https://x.com/HuanChengPo)，或通过 Telegram 频道 [@vpnhood_osaka](https://t.me/vpnhood_osaka) 联系。
 
 ### 合规使用边界
 
