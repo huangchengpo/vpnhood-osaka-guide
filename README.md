@@ -1,113 +1,227 @@
-# VpnHood Osaka Guide — 日本大阪节点使用与自助开通指南
+# VpnHood Osaka Guide — Japan (Osaka) VPN Access Key Setup & USDT Auto-Delivery
 
-> **Self-hosted VpnHood Japan (Osaka) node** · Windows / macOS / Android / iOS · 3-chain USDT (Arbitrum / Polygon / Tron TRC-20) automatic checkout & instant Access Key delivery.
+> **Self-hosted VpnHood node in Osaka, Japan** · Android / Windows / macOS / iOS · Pay with USDT on Arbitrum One, Polygon PoS or TRON (TRC-20) · Access Key delivered automatically after on-chain confirmation.
 
-- **官方网站 / Official Website**: [https://vpn.huangchengpo.com/](https://vpn.huangchengpo.com/)
-- **产品落地页 / Landing Page**: [https://vpn.huangchengpo.com/landing/](https://vpn.huangchengpo.com/landing/)
-- **Telegram 公开公告频道 / Announcement Channel**: [https://t.me/vpnhood_osaka](https://t.me/vpnhood_osaka)
+- 🌐 **Landing page (plans, live node status & stock):** https://vpn.huangchengpo.com/landing/
+- 🛒 **Automatic checkout:** https://vpn.huangchengpo.com/
+- 📣 **Telegram announcements & status channel:** https://t.me/vpnhood_osaka
 
----
-
-## 目录 / Table of Contents
-
-- [什么是 VpnHood？](#什么是-vpnhood)
-- [日本大阪节点三档透明规格](#日本大阪节点三档透明规格)
-- [3 分钟快速开通流程](#3-分钟快速开通流程)
-- [全平台官方客户端下载](#全平台官方客户端下载)
-- [实测延迟参考](#实测延迟参考--latency-reference)
-- [文档导航](#文档导航)
-- [检索关键词](#检索关键词--keywords)
-- [新节点地区投票与意见反馈](#新节点地区投票与意见反馈)
+**中文简明版见下方 → [中文简明版](#中文简明版)**
 
 ---
 
-## 什么是 VpnHood？
+## Contents
 
-[VpnHood](https://github.com/vpnhood/VpnHood) 是一款开源、轻量、面向抗干扰网络环境设计的现代化 VPN 协议与客户端生态：
-
-- **开源透明**：客户端与服务端核心代码均在 GitHub 开源，基于 HTTPS/TLS 流量特征封装，兼容性好。
-- **配置极简**：无需手动填写复杂节点参数或订阅转换，拿到 `Access Key` 后复制粘贴到官方客户端即可一键连接。
-- **跨平台支持**：提供 Windows、macOS、Android、iOS 官方客户端，支持按应用分流与局域网直连等常用功能。
-
-> **English Summary**: VpnHood is an open-source, lightweight VPN protocol designed for reliable connectivity. Simply import your Access Key into the official VpnHood Client on Windows, macOS, Android, or iOS and connect in seconds.
+- [Plans](#plans)
+- [How instant auto-delivery works](#how-instant-auto-delivery-works)
+- [Pay with USDT on three chains](#pay-with-usdt-on-three-chains)
+- [Import your Access Key](#import-your-access-key)
+  - [Android](#android) · [Windows](#windows) · [macOS](#macos) · [iOS / iPadOS](#ios--ipados)
+- [FAQ](#faq)
+- [Acceptable Use Policy](#acceptable-use-policy)
+- [Documentation index](#documentation-index)
+- [中文简明版](#中文简明版)
 
 ---
 
-## 日本大阪节点三档透明规格
+## Plans
 
-当前主力上线节点为 **日本大阪（Osaka, Japan）**，所有套餐均明码标价、无隐藏扣费，支持链上 USDT 自动核账发码：
-
-| 套餐档位 / Plan | 价格 / Price | 有效期 / Duration | 流量配额 / Traffic | 设备数 / Devices | 适用人群 / Best For |
+| Plan | Price | Validity | Data | Devices | Notes |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **7 天体验档 (7-Day Trial)** | **1 USDT** | 7 天 | 5 GB | 1 台设备 | 首次实测大阪节点延迟、带宽与日常可用性 |
-| **30 天月卡档 (30-Day Monthly)** | **2.5 USDT** | 30 天 | 60 GB | 2 台设备 | 日常办公、AI 工具、开发与轻度流媒体主力使用 |
-| **90 天季卡档 (90-Day Quarterly)** | **6.5 USDT** | 90 天 | 180 GB 总流量（单月上限 60 GB） | 2 台设备 | 已体验稳定、追求更高性价比的续费老客 |
+| **7-Day Trial** | **1 USDT** | 7 days | 5 GB total | 1 | Test the Osaka route on your own network |
+| **30-Day Monthly** | **2.5 USDT** | 30 days | 60 GB total | 2 | Both devices share one allowance |
+| **90-Day Quarterly** | **6.5 USDT** | 90 days | 180 GB total (max 60 GB per 30-day cycle) | 2 | For returning users |
 
-- **支持收款链路**：`Arbitrum`、`Polygon`、`Tron (TRC-20)` 三链 USDT。
-- **推荐链路**：若追求极低链上手续费（Gas Fee）与更快到账，优先推荐 **Arbitrum** 或 **Polygon**；习惯使用交易所/钱包常规转账也可选择 **Tron (TRC-20)**。
+- Access ends at expiry or when the data allowance is used up, whichever comes first. 1 GB = 1,000 MB.
+- No account and no automatic renewal. You renew only when you need it.
+- Live availability of each plan is shown on the landing page: https://vpn.huangchengpo.com/landing/#live-status
 
----
+### Latency reference
 
-## 3 分钟快速开通流程
+| Path | Average latency | Packet loss |
+| :--- | :---: | :---: |
+| Singapore → Osaka | about 76–81 ms | 0% |
 
-1. **访问官网选档**：打开 [https://vpn.huangchengpo.com/](https://vpn.huangchengpo.com/)，选择 7 天体验档（1 USDT）、30 天月卡档（2.5 USDT）或 90 天季卡档（6.5 USDT）。
-2. **选择支付链并创建订单**：在 `Arbitrum`、`Polygon` 或 `Tron (TRC-20)` 中任选一条链，系统会生成一笔带**唯一小数金额**的专属订单。
-3. **按精准金额转出 USDT**：使用任意支持该链的钱包或交易所，**严格按照页面显示的唯一小数金额**转账（务必确保实际到账金额与订单金额完全一致）。
-4. **链上自动核账发码**：链上确认到账后，页面自动核销并下发专属 `Access Key`，请立即复制并妥善保存。
-5. **导入客户端一键连接**：打开 VpnHood 官方客户端，点击添加 Access Key 并粘贴导入，点击连接即可使用。
-
-> 详细转账与避坑说明请查看：[docs/usdt-checkout.md](./docs/usdt-checkout.md)
+Reference measurement only, not an SLA. Your own route depends on your local network.
 
 ---
 
-## 全平台官方客户端下载
+## How instant auto-delivery works
 
-请务必仅从 **VpnHood 官方渠道** 下载安装客户端，避免使用来路不明的第三方修改版：
+1. **Create an order.** Open https://vpn.huangchengpo.com/, choose a pass and a USDT network. The checkout shows the receiving address, a QR code and an **exact amount**. The amount includes a small 0.01–0.09 USDT identifier that matches the payment to your order.
+2. **Send the exact amount** within the 15-minute order window, on the same network you selected.
+3. **Automatic on-chain verification.** The system checks the blockchain by itself. You do not need to send a transaction hash or a private message.
+4. **Get your Access Key.** As soon as the payment is confirmed on-chain, your VpnHood Access Key appears on the checkout page, typically within about 30 seconds of confirmation. Copy it and store it somewhere private.
 
-| 平台 / Platform | 官方获取渠道 / Official Download |
+---
+
+## Pay with USDT on three chains
+
+| Network | Token | Typical fee | Typical confirmation | Best for |
+| :--- | :---: | :---: | :---: | :--- |
+| **Arbitrum One** | USDT | Very low | Seconds to under a minute | Recommended for small payments |
+| **Polygon PoS** | USDT | Very low | Seconds to under a minute | Recommended for small payments |
+| **TRON (TRC-20)** | USDT | Higher (depends on exchange withdrawal fee / energy) | Usually within about a minute | Users whose wallet or exchange uses TRC-20 |
+
+Checklist to avoid a stuck payment:
+
+- Send **only USDT**, and only on the network selected for your order. Cross-chain or wrong-token transfers cannot be recovered.
+- Make sure the **amount actually received** equals the exact order amount. Exchanges may deduct a withdrawal fee, so check the "net received" value.
+- Send the payment **once**, in a single transfer, before the order expires. If the order expired, create a new one instead of paying the old amount.
+- Keep your transaction hash (TxID) until the Access Key is delivered.
+
+Details: [docs/usdt-checkout.md](./docs/usdt-checkout.md)
+
+---
+
+## Import your Access Key
+
+Download the official VpnHood client only from official sources:
+
+| Platform | Official download |
 | :--- | :--- |
-| **Windows** | [VpnHood GitHub Releases](https://github.com/vpnhood/VpnHood/releases)（下载 Windows 安装包）或 [VpnHood 官网](https://www.vpnhood.com/) |
-| **macOS** | [VpnHood GitHub Releases](https://github.com/vpnhood/VpnHood/releases) 或 App Store 搜索 **VpnHood! Client** |
-| **Android** | [Google Play — VpnHood! Client](https://play.google.com/store/apps/details?id=com.vpnhood.client.android) 或 [GitHub Releases APK](https://github.com/vpnhood/VpnHood/releases) |
-| **iOS / iPadOS** | App Store 搜索 **VpnHood! Client**（需非中国大陆区 Apple ID） |
+| Android | [Google Play — VpnHood! Client](https://play.google.com/store/apps/details?id=com.vpnhood.client.android) or [GitHub Releases (APK)](https://github.com/vpnhood/VpnHood/releases) |
+| Windows | [GitHub Releases](https://github.com/vpnhood/VpnHood/releases) or [vpnhood.com](https://www.vpnhood.com/) |
+| macOS | App Store (search **VpnHood! Client**) or [GitHub Releases](https://github.com/vpnhood/VpnHood/releases) |
+| iOS / iPadOS | App Store (search **VpnHood! Client**; requires an Apple ID from a region where the app is available) |
 
-> 各平台导入步骤与连接排查详见：[docs/client-setup.md](./docs/client-setup.md)
+Before you start: copy the **entire** Access Key from the checkout page, with no leading/trailing spaces or missing characters, and quit any other VPN or proxy app.
+
+### Android
+
+1. Install **VpnHood! Client** from Google Play (or the official APK).
+2. Open the app and tap **Add Access Key**.
+3. Paste the full Access Key and save it.
+4. Tap **Connect** and accept the Android VPN connection request.
+5. Optional: use the app filter in settings to choose which apps go through the tunnel.
+
+### Windows
+
+1. Install the Windows client from [GitHub Releases](https://github.com/vpnhood/VpnHood/releases).
+2. Start **VpnHood Client**. If Windows asks to allow the firewall rule or network adapter driver, choose **Allow**.
+3. Open **Manage servers** → **Add Access Key**.
+4. Paste the full Access Key and save.
+5. Select the Osaka server and click **Connect**.
+
+### macOS
+
+1. Install **VpnHood! Client** from the App Store or the official GitHub Releases.
+2. Open the app and click **Add Access Key**.
+3. Paste the full Access Key and confirm.
+4. Click **Connect**. On the first connection macOS asks to add a VPN configuration; allow it with your password or Touch ID.
+
+### iOS / iPadOS
+
+1. Install **VpnHood! Client** from the App Store.
+2. Open the app and tap **Add Access Key**.
+3. Paste the full Access Key and save.
+4. Tap **Connect**, then tap **Allow** in the iOS prompt and confirm with Face ID / Touch ID / passcode to install the VPN configuration.
+
+More detail: [docs/client-setup.md](./docs/client-setup.md) · [docs/mobile-setup.md](./docs/mobile-setup.md) · [docs/desktop-setup.md](./docs/desktop-setup.md) · [docs/troubleshooting.md](./docs/troubleshooting.md)
 
 ---
 
-## 实测延迟参考 / Latency Reference
+## FAQ
 
-| 测试路径 / Path | 平均延迟 / Avg latency | 丢包 / Loss | TCP 443 握手 |
-| :--- | :---: | :---: | :---: |
-| 新加坡 → 大阪 / Singapore → Osaka | 76.2 ms | 0% | 88 ms |
+**Is an account required?**
+No. Choose a pass, pay the exact USDT amount, and the Access Key is shown on the checkout page.
 
-> 以上为新加坡→大阪实测参考值，**非固定 SLA 承诺**，实际体验取决于你的本地网络与线路。/ Reference measurement only, not an SLA.
+**How long does delivery take?**
+Usually about 30 seconds after the transfer is confirmed on-chain. Confirmation time depends on the network.
+
+**I paid but no key appeared. What should I do?**
+First check that you used the correct network and that the received amount exactly matches the order. Keep the checkout page open and your TxID. If the key still does not appear, contact us through the Telegram channel https://t.me/vpnhood_osaka with your TxID. Never post your Access Key publicly.
+
+**The key cannot be imported.**
+Copy the key again in full, remove spaces or line breaks, and update to the latest official VpnHood client.
+
+**Connected, but pages do not load.**
+Quit other VPN/proxy apps and browser proxy extensions, switch between Wi-Fi and mobile data, and make sure the device clock is set automatically.
+
+**Device limit reached.**
+Each plan allows a fixed number of simultaneous devices (1 for the trial, 2 for monthly and quarterly). Disconnect an unused device.
+
+**Can I get a refund?**
+Digital passes are non-refundable once the Access Key is delivered, except where required by law. For each day the node is unavailable, affected passes are extended by one day.
+
+**Can I vote for a new server region?**
+Yes. Use the feedback form at the bottom of https://vpn.huangchengpo.com/landing/ or https://vpn.huangchengpo.com/.
+
+More: [docs/faq.md](./docs/faq.md)
 
 ---
 
-## 文档导航
+## Acceptable Use Policy
 
-- 📘 **[全平台客户端配置与排查指南 (`docs/client-setup.md`)](./docs/client-setup.md)** — Windows / macOS / Android / iOS 导入 Access Key 分步教程与常见故障处理
-- 💳 **[三链 USDT 自助下单与核账说明 (`docs/usdt-checkout.md`)](./docs/usdt-checkout.md)** — Arbitrum / Polygon / Tron (TRC-20) 转账精度、手续费与凭证保管指南
-- 📱 **[手机端配置 iOS / Android (docs/mobile-setup.md)](./docs/mobile-setup.md)** — 安装、导入 Access Key、分流与省电建议（中英双语）
-- 💻 **[桌面端配置 Windows / macOS / Linux (docs/desktop-setup.md)](./docs/desktop-setup.md)** — 客户端配置与常见问题（中英双语）
-- 🛠️ **[连接排障与自助查单 (docs/troubleshooting.md)](./docs/troubleshooting.md)** — 连接排查、三链 USDT 确认时间与 TxID 查单
-- ❓ **[常见问题解答 (`docs/faq.md`)](./docs/faq.md)** — 设备数限制、流量计算、更换设备与新节点投票说明
+Use the service only where it is lawful for you, and follow the Vultr Acceptable Use Policy. The following are prohibited and lead to termination without refund:
 
----
+- Network scanning or probing
+- Flooding or denial-of-service attacks
+- Bulk spam
+- Tor exits or other anonymous exit relays
+- Open proxies, unrestricted relays
+- Any unlawful use
 
-## 新节点地区投票与意见反馈
-
-目前主力节点为 **日本大阪（Osaka）**。如果你希望我们优先加开其他地区的 VPS 节点，欢迎直接在官网页面底部的 **「意见反馈 / 想要的新 VPS 地区」** 表单投票或留言：
-
-- 支持一键投票地区：**东京、新加坡、香港、洛杉矶、法兰克福、伦敦**，也支持填写自定义地区。
-- 投票入口：[https://vpn.huangchengpo.com/](https://vpn.huangchengpo.com/) 或 [https://vpn.huangchengpo.com/landing/](https://vpn.huangchengpo.com/landing/)
-- 节点上线公告、测速更新与补货通知会第一时间发布在 Telegram 公开频道：[https://t.me/vpnhood_osaka](https://t.me/vpnhood_osaka)
+The service is intended for privacy, safer public Wi-Fi while travelling, and low-latency access to Japan where routes permit. It is a single node with no failover. Available only in eligible overseas markets; not offered in mainland China, in jurisdictions requiring local telecom or business licensing, or to people and regions subject to applicable international restrictions, including OFAC sanctions.
 
 ---
 
-## 检索关键词 / Keywords
+## Documentation index
 
-VpnHood 教程、VpnHood 客户端配置、VpnHood Access Key 导入、日本大阪 VPS 节点、大阪低延迟节点、USDT 购买 VPN、Arbitrum / Polygon / TRC-20 USDT 支付、iOS VpnHood 设置、Android VpnHood 分流、Windows / macOS / Linux VpnHood 客户端。
+- 📘 [Client setup for all platforms (docs/client-setup.md)](./docs/client-setup.md)
+- 💳 [Three-chain USDT checkout (docs/usdt-checkout.md)](./docs/usdt-checkout.md)
+- 📱 [Mobile setup: iOS / Android (docs/mobile-setup.md)](./docs/mobile-setup.md)
+- 💻 [Desktop setup: Windows / macOS / Linux (docs/desktop-setup.md)](./docs/desktop-setup.md)
+- 🛠️ [Troubleshooting (docs/troubleshooting.md)](./docs/troubleshooting.md)
+- ❓ [FAQ (docs/faq.md)](./docs/faq.md)
 
-VpnHood tutorial, VpnHood client setup, import VpnHood access key, Japan Osaka node, low-latency Osaka VPS, pay with USDT, Arbitrum / Polygon / TRC-20 checkout, VpnHood iOS / Android / Windows / macOS / Linux guide.
+---
+
+## 中文简明版
+
+**日本大阪 VpnHood 节点**：支持 Arbitrum One、Polygon PoS、TRON (TRC-20) 三链 USDT 付款，链上确认后自动发放 Access Key。
+
+- 落地页（套餐、实时节点状态与余量）：https://vpn.huangchengpo.com/landing/
+- 自动收银台：https://vpn.huangchengpo.com/
+- Telegram 公告与状态频道：https://t.me/vpnhood_osaka
+
+### 套餐
+
+| 套餐 | 价格 | 有效期 | 流量 | 设备数 |
+| :--- | :---: | :---: | :---: | :---: |
+| 7 天体验档 | 1 USDT | 7 天 | 5 GB | 1 台 |
+| 30 天月卡档 | 2.5 USDT | 30 天 | 60 GB | 2 台 |
+| 90 天季卡档（老客） | 6.5 USDT | 90 天 | 180 GB（每 30 天上限 60 GB） | 2 台 |
+
+### 自动发码流程
+
+1. 打开收银台，选择套餐和 USDT 网络，页面会显示收款地址和**精确金额**（含 0.01–0.09 USDT 的订单识别小数）。
+2. 在 15 分钟订单有效期内，用**同一条网络**一次性转入**完全相同**的金额。交易所提币会扣手续费，请确认实际到账金额一致。
+3. 系统自动在链上核账，无需提交交易哈希或私信。
+4. 链上确认后，Access Key 会直接显示在收银台页面，通常在确认后约 30 秒内。请立即复制并妥善保存，不要公开分享。
+
+### 各平台导入 Access Key
+
+- **Android**：Google Play 安装 **VpnHood! Client** → 打开 App 点 **添加 Access Key** → 粘贴完整密钥并保存 → 点 **Connect**，同意系统 VPN 授权。
+- **Windows**：从 GitHub Releases 安装 → 启动客户端（防火墙/网卡驱动提示选「允许」）→ **Manage servers** → **Add Access Key** → 粘贴保存 → 选中大阪节点点 **Connect**。
+- **macOS**：App Store 或 GitHub Releases 安装 → **Add Access Key** 粘贴保存 → 点 **Connect**，首次连接按提示允许添加 VPN 配置。
+- **iOS / iPadOS**：App Store 安装 **VpnHood! Client** → **Add Access Key** 粘贴保存 → 点 **Connect** → 系统弹窗点「允许」并用面容/密码确认。
+
+### 常见问题
+
+- **需要注册账号吗？** 不需要，也没有自动续费。
+- **付了款没出 Key？** 先核对网络和实际到账金额是否与订单完全一致，保留 TxID，仍未出码请通过 Telegram 频道 https://t.me/vpnhood_osaka 联系，附上 TxID（不要公开 Access Key）。
+- **导入失败？** 重新完整复制密钥，去掉空格和换行，并升级到最新官方客户端。
+- **连上但打不开网页？** 退出其他 VPN/代理和浏览器代理插件，切换 Wi-Fi 与移动网络测试，确认系统时间自动同步。
+
+### 合规使用边界
+
+遵守 Vultr 可接受使用政策：禁止网络扫描探测、洪水/拒绝服务攻击、群发垃圾信息、Tor 出口或其他匿名出口中继、开放代理、无限制中继及一切违法用途，违规将终止服务且不退款。仅面向符合条件的海外市场，不向中国大陆、要求本地电信或经营许可的司法辖区，以及受适用国际制裁（含 OFAC）限制的个人或地区提供服务。
+
+---
+
+## Keywords
+
+VpnHood tutorial, VpnHood client setup, import VpnHood access key, Japan VPN, Osaka VPN node, buy VPN with USDT, crypto VPN, Arbitrum / Polygon / TRC-20 USDT checkout, VpnHood Android / Windows / macOS / iOS guide.
+
+VpnHood 教程、VpnHood Access Key 导入、日本大阪节点、USDT 购买 VPN、三链 USDT 自动发码、iOS / Android / Windows / macOS VpnHood 设置。
