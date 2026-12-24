@@ -126,13 +126,37 @@ More detail: [docs/client-setup.md](./docs/client-setup.md) · [docs/mobile-setu
 
 **Want Your Own Private VPS? — 1-on-1 Self-Hosting Setup ($19 USDT, One-Time)**
 
-If you would rather run a server that only you control, we offer a one-time 1-on-1 setup walkthrough for your own private VpnHood server:
+If you would rather run a server that only you control, we offer a one-time 1-on-1 setup walkthrough for your own private VpnHood server.
+
+**How it works**
 
 - **Your own server, your own control.** You rent your own VPS (Vultr / Hetzner / DigitalOcean, etc.) under your own account and keep 100% root control.
 - **1-on-1 text/script walkthrough.** We guide you through installing open-source VpnHood! SERVER, generating private keys for your own devices, and applying basic firewall hardening.
 - **One-time fee: $19 USDT** (Arbitrum / Polygon / TRC-20).
 
-**Book a session:** DM [@HuanChengPo on X](https://x.com/HuanChengPo) or contact us via the Telegram channel [@vpnhood_osaka](https://t.me/vpnhood_osaka).
+### What You End Up With
+
+- A private node registered **100% in your own name**, with a **dedicated IP** used only by you.
+- Open-source **VpnHood! SERVER** installed, running and tested, with **basic firewall hardening** applied.
+- Your choice of location: **Japan, Singapore, Europe, the US** or any other region your VPS provider offers.
+- Access keys that import into the official VpnHood client on **Windows, macOS, Android and iOS**; paste the key and connect.
+- A **reusable checklist of install and security scripts** you can run again yourself.
+
+### What You Can Do With It
+
+- Connect your **phone, laptop and tablet** whenever you like, on a server with no other users sharing its bandwidth.
+- Use it for **remote work across regions, development and testing, accessing overseas AI and cloud services**, or everyday stable connectivity while travelling.
+- **Switch or add locations** whenever you need, by setting up another server in a different region.
+- **Add or remove device keys yourself**, and manage traffic limits and access permissions on your own terms.
+
+### Why It's Better Than Shared VPNs
+
+1. **100% privacy and control.** The VPS is bought in your name and you hold root access. Your traffic does not pass through any third-party shared node or managed logs.
+2. **A clean, dedicated IP.** You avoid the flagged IPs that thousands of commercial VPN users share, which means fewer risk checks, CAPTCHAs and rate limits.
+3. **Very low long-term cost.** Pay $19 USDT once to learn and set it up, then only the VPS provider's normal monthly rent (commonly about $3.5–$6/month), with no subscription markup.
+4. **Learn once, reuse forever.** You get the full text guide and script checklist, so later you can spin up a new node yourself in about 5 minutes.
+
+**Book a session ($19 USDT, one-time):** DM [@HuanChengPo on X](https://x.com/HuanChengPo) or contact us via the Telegram channel [@vpnhood_osaka](https://t.me/vpnhood_osaka).
 
 ---
 
@@ -236,7 +260,30 @@ The service is intended for privacy, safer public Wi-Fi while travelling, and lo
 - **服务器归你所有、完全掌控：** 你用自己的账号租用 VPS（Vultr / Hetzner / DigitalOcean 等），保留 100% root 权限。
 - **1 对 1 文字/脚本指导：** 带你安装开源 VpnHood! SERVER、为你自己的设备生成私有密钥，并完成基础防火墙加固。
 - **一次性费用：$19 USDT**（Arbitrum / Polygon / TRC-20）。
-- **预约方式：** 在 X 私信 [@HuanChengPo](https://x.com/HuanChengPo)，或通过 Telegram 频道 [@vpnhood_osaka](https://t.me/vpnhood_osaka) 联系。
+
+#### 最终效果
+
+- 一台 **100% 登记在你名下**的私人节点，拥有只供你使用的**独享 IP**。
+- 开源 **VpnHood! SERVER** 已安装、跑通并测试，并完成**基础防火墙加固**。
+- 机房任选：**日本、新加坡、欧美**或 VPS 服务商提供的其他任意地区。
+- 生成的密钥可在 **Windows、macOS、Android、iOS** 官方 VpnHood 客户端导入，粘贴即可连接。
+- 附一份**可复用的安装与安全脚本清单**，以后可以自己再跑一遍。
+
+#### 可以做什么
+
+- 手机、电脑、平板多设备随时连接，服务器带宽不与其他用户共享。
+- 用于**跨境远程办公、开发测试、访问海外 AI 和云服务**，或旅行途中的日常稳定连接。
+- 需要时随时**切换或扩展机房**，在其他地区再开一台服务器即可。
+- **自主增删设备 Key**，按自己的需要管理流量和访问权限。
+
+#### 核心好处：为什么比共享 VPN 更好
+
+1. **100% 隐私与掌控权：** VPS 买在自己名下、自己握有 root 权限，流量不经过任何第三方共享节点或代管日志。
+2. **干净独享 IP：** 避开商业 VPN 大量用户共用、容易被标记的 IP，减少风控、验证码和限流。
+3. **长期成本极低：** $19 USDT 一次性学会并搭好，之后只需按原价付 VPS 月租（常见约 $3.5–$6/月），没有任何订阅溢价。
+4. **一次学会，终身复用：** 拿到完整文字教程和脚本清单，以后自己大约 5 分钟就能再开一个新节点。
+
+- **预约方式（$19 USDT，一次性）：** 在 X 私信 [@HuanChengPo](https://x.com/HuanChengPo)，或通过 Telegram 频道 [@vpnhood_osaka](https://t.me/vpnhood_osaka) 联系。
 
 ### 合规使用边界
 
